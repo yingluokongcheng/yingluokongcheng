@@ -6,7 +6,7 @@ I study Statistics at Columbia University, with a focus on Advanced Machine Lear
 
 I am interested in using data to understand problems, evaluate models, and support decisions. I am seeking 2027 new graduate opportunities in data analytics, data science, and risk analytics.
 
-## Featured project
+## Featured projects
 
 ### [TransE Link Prediction](https://github.com/yingluokongcheng/transe-link-prediction)
 
@@ -15,6 +15,14 @@ A PyTorch implementation of knowledge graph embeddings with deterministic data p
 - Trace the workflow from data validation to training and model evaluation.
 - Run a small synthetic example locally, without downloading a dataset.
 - Inspect recorded results with explicit dataset and evaluation limits.
+
+### [Olist Repeat Purchase](https://github.com/yingluokongcheng/olist-repeat-purchase)
+
+An observational study of whether fulfillment experience and regional purchase mix help predict repeat purchases in public Olist data.
+
+- Audit the customer cohort and build historical features using only information available at the time.
+- Compare logistic regression, probability calibration, and a fixed LightGBM benchmark, retaining unsuccessful changes.
+- Regional features showed no stable incremental benefit; LightGBM did not establish a clear overall advantage. Later comparisons reused the evaluation set and remain exploratory.
 
 ## Tools and methods
 
