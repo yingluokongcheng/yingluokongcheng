@@ -24,6 +24,14 @@ An observational study of whether fulfillment experience and regional purchase m
 - Compare logistic regression, probability calibration, and a fixed LightGBM benchmark, retaining unsuccessful changes.
 - Regional features showed no stable incremental benefit; LightGBM did not establish a clear overall advantage. Later comparisons reused the evaluation set and remain exploratory.
 
+### [GA4 Event Quality & Observed Purchase Paths](https://github.com/yingluokongcheng/ga4-event-quality-sql)
+
+A local DuckDB SQL project auditing a third-party GA4 event extract and examining how missing records and tied timestamps affect observed purchase paths.
+
+- Build composite-key sessions and ordered paths with CTEs, inequality joins, conditional aggregation, and correlated subqueries.
+- Keep metric denominators explicit, preserve full session histories before filtering, and validate the SQL with semantic tests and a local Streamlit dashboard.
+- Retain all 92 dates, including 18 flagged dates. Incomplete paths are not labeled as true churn; the extract cannot establish tracking causes or business uplift.
+
 ## Tools and methods
 
 Python · PyTorch · pandas · NumPy · SQL · Excel · Neo4j / Cypher
