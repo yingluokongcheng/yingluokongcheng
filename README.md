@@ -32,11 +32,19 @@ A local DuckDB SQL project auditing a third-party GA4 event extract and examinin
 - Keep metric denominators explicit, preserve full session histories before filtering, and validate the SQL with semantic tests and a local Streamlit dashboard.
 - Retain all 92 dates, including 18 flagged dates. Incomplete paths are not labeled as true churn; the extract cannot establish tracking causes or business uplift.
 
+### [Hillstrom Email Incrementality](https://github.com/yingluokongcheng/hillstrom-email-incrementality)
+
+A reproducible retrospective analysis of a public three-arm email experiment, focusing on experimental design principles and statistical inference.
+
+- Define the assignment-based population, primary outcome, effect estimand, and comparison family; audit allocation ratios, baseline balance, missingness, and identical records.
+- Estimate absolute purchase-rate effects with score-based confidence intervals and Bonferroni correction; compare uncertainty with a fixed practical-effect scenario and validate numerical inference independently.
+- Keep regional and secondary outcomes exploratory, including intervals crossing zero. Results rely on source and independence assumptions and do not establish profitability, regional heterogeneity, or deployed business uplift.
+
 ## Tools and methods
 
 Python · PyTorch · pandas · NumPy · SQL · Excel · Neo4j / Cypher
 
-Statistical analysis · Time series forecasting · Knowledge graphs · Model evaluation
+Experimental design · Statistical inference · Multiple comparisons · Statistical analysis · Time series forecasting · Knowledge graphs · Model evaluation
 
 ## Education
 
