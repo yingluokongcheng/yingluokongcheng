@@ -8,6 +8,8 @@ I’m pursuing an M.A. in Statistics at Columbia University and seeking **2027 D
 
 ## [GA4](https://github.com/yingluokongcheng/ga4-event-quality-sql) · Auditing an e-commerce funnel with SQL
 
+**[Explore the interactive GA4 case](https://yingluokongcheng.github.io/ga4-event-quality-sql/)**
+
 I used DuckDB SQL to reconstruct 360,129 sessions from 4.3 million events in a third-party GA4 extract. Among 4,848 sessions with a recorded purchase, **42.7% lacked the full sequence** of product view → cart → checkout → purchase in strict timestamp order.
 
 On 18 days, the data showed purchases but no add-to-cart events. I’d check tracking and export logs before recommending a checkout redesign.
