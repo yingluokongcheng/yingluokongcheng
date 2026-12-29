@@ -1,54 +1,37 @@
 # Chenghao (Kris) Fan
 
-**Statistics · Data Analytics · Machine Learning**
+**Data Analytics · Product Analytics** | SQL · Python · Experimentation
 
-I study Statistics at Columbia University, with a focus on Advanced Machine Learning. My background combines mathematics, actuarial science, and computer science coursework at the University of Connecticut.
+I’m pursuing an M.A. in Statistics at Columbia University and seeking **2027 Data Analyst and Product Analyst roles**. I focus on purchase funnels, experimentation, and customer retention.
 
-I am interested in using data to understand problems, evaluate models, and support decisions. I am seeking 2027 new graduate opportunities in data analytics, data science, and risk analytics.
+**One-page business cases** · [Can we trust the purchase funnel?](https://github.com/yingluokongcheng/ga4-event-quality-sql/blob/main/docs/BUSINESS_CASE.md) · [Did the emails increase purchases?](https://github.com/yingluokongcheng/hillstrom-email-incrementality/blob/main/docs/BUSINESS_CASE.md)
 
-## Featured projects
+## [GA4](https://github.com/yingluokongcheng/ga4-event-quality-sql) · Auditing an e-commerce funnel with SQL
 
-### [TransE Link Prediction](https://github.com/yingluokongcheng/transe-link-prediction)
+I used DuckDB SQL to reconstruct 360,129 sessions from 4.3 million events in a third-party GA4 extract. Among 4,848 sessions with a recorded purchase, **42.7% lacked the full sequence** of product view → cart → checkout → purchase in strict timestamp order.
 
-A PyTorch implementation of knowledge graph embeddings with deterministic data preparation, negative sampling, L1/L2 experiments, and raw/filtered ranking evaluation.
+On 18 days, the data showed purchases but no add-to-cart events. I’d check tracking and export logs before recommending a checkout redesign.
 
-- Trace the workflow from data validation to training and model evaluation.
-- Run a small synthetic example locally, without downloading a dataset.
-- Inspect recorded results with explicit dataset and evaluation limits.
+[Funnel SQL](https://github.com/yingluokongcheng/ga4-event-quality-sql/blob/main/sql/02_paths.sql) · [SQL walkthrough](https://github.com/yingluokongcheng/ga4-event-quality-sql/blob/main/docs/SQL_WALKTHROUGH.md) · [Dashboard preview (Chinese)](https://github.com/yingluokongcheng/ga4-event-quality-sql/blob/main/reports/screenshots/purchase-paths.png)
 
-### [Olist Repeat Purchase](https://github.com/yingluokongcheng/olist-repeat-purchase)
+## [Hillstrom](https://github.com/yingluokongcheng/hillstrom-email-incrementality) · Measuring the effect of email on purchases
 
-An observational study of whether fulfillment experience and regional purchase mix help predict repeat purchases in public Olist data.
+I analyzed 64,000 records from a historical three-arm experiment. Compared with no email, the estimated two-week increase per 10,000 assignments was **68 additional purchasers** for the men’s merchandise email and **31** for the women’s merchandise email.
 
-- Audit the customer cohort and build historical features using only information available at the time.
-- Compare logistic regression, probability calibration, and a fixed LightGBM benchmark, retaining unsuccessful changes.
-- Regional features showed no stable incremental benefit; LightGBM did not establish a clear overall advantage. Later comparisons reused the evaluation set and remain exploratory.
+Both adjusted 97.5% confidence intervals were above a hypothetical benchmark of 10 per 10,000. I’d check margins, contact costs, and unsubscribes before expanding either campaign.
 
-### [GA4 Event Quality & Observed Purchase Paths](https://github.com/yingluokongcheng/ga4-event-quality-sql)
+[Study design](https://github.com/yingluokongcheng/hillstrom-email-incrementality/blob/main/docs/STUDY.md) · [Analysis code](https://github.com/yingluokongcheng/hillstrom-email-incrementality/blob/main/scripts/analyze.py)
 
-A local DuckDB SQL project auditing a third-party GA4 event extract and examining how missing records and tied timestamps affect observed purchase paths.
+## [Olist](https://github.com/yingluokongcheng/olist-repeat-purchase) · Predicting repeat purchases
 
-- Build composite-key sessions and ordered paths with CTEs, inequality joins, conditional aggregation, and correlated subqueries.
-- Keep metric denominators explicit, preserve full session histories before filtering, and validate the SQL with semantic tests and a local Streamlit dashboard.
-- Retain all 92 dates, including 18 flagged dates. Incomplete paths are not labeled as true churn; the extract cannot establish tracking causes or business uplift.
+Of 51,981 customers, 567 had another order approved within 90 days of first delivery. State-level category mix showed **no consistent predictive gain**. Later comparisons reused the evaluation set and remain exploratory.
 
-### [Hillstrom Email Incrementality](https://github.com/yingluokongcheng/hillstrom-email-incrementality)
+[Experiment history](https://github.com/yingluokongcheng/olist-repeat-purchase/blob/main/docs/experiment_history.md) · [Model results](https://github.com/yingluokongcheng/olist-repeat-purchase/blob/main/reports/v3/metrics.csv) · [Model comparison code](https://github.com/yingluokongcheng/olist-repeat-purchase/blob/main/analysis/v3/run_fixed.py)
 
-A reproducible retrospective analysis of a public three-arm email experiment, focusing on experimental design principles and statistical inference.
+## [TransE](https://github.com/yingluokongcheng/transe-link-prediction) · Knowledge graph link prediction
 
-- Define the assignment-based population, primary outcome, effect estimand, and comparison family; audit allocation ratios, baseline balance, missingness, and identical records.
-- Estimate absolute purchase-rate effects with score-based confidence intervals and Bonferroni correction; compare uncertainty with a fixed practical-effect scenario and validate numerical inference independently.
-- Keep regional and secondary outcomes exploratory, including intervals crossing zero. Results rely on source and independence assumptions and do not establish profitability, regional heterogeneity, or deployed business uplift.
+This PyTorch project compares L1 and L2 distances. The reported rankings cover only the first 100 test triples in an FB15k-237 subset.
 
-## Tools and methods
+[Evaluation protocol](https://github.com/yingluokongcheng/transe-link-prediction/blob/main/docs/EXPERIMENTS.md) · [Ranking code](https://github.com/yingluokongcheng/transe-link-prediction/blob/main/src/evaluate.py)
 
-Python · PyTorch · pandas · NumPy · SQL · Excel · Neo4j / Cypher
-
-Experimental design · Statistical inference · Multiple comparisons · Statistical analysis · Time series forecasting · Knowledge graphs · Model evaluation
-
-## Education
-
-- **Columbia University** — M.A. in Statistics, Advanced Machine Learning Track
-- **University of Connecticut** — B.A. in Mathematics/Actuarial Science; Minor in Computer Science
-
-I value readable code, reproducible experiments, and clear explanations of what results do—and do not—show.
+**Academic background** · Advanced Machine Learning track at Columbia University. B.A. in Mathematics/Actuarial Science with a minor in Computer Science from the University of Connecticut.
