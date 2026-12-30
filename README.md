@@ -18,6 +18,8 @@ On 18 days, the data showed purchases but no add-to-cart events. I’d check tra
 
 ## [Hillstrom](https://github.com/yingluokongcheng/hillstrom-email-incrementality) · Measuring the effect of email on purchases
 
+**[Explore the interactive Hillstrom case](https://yingluokongcheng.github.io/hillstrom-email-incrementality/)**
+
 I analyzed 64,000 records from a historical three-arm experiment. Compared with no email, the estimated two-week increase per 10,000 assignments was **68 additional purchasers** for the men’s merchandise email and **31** for the women’s merchandise email.
 
 Both adjusted 97.5% confidence intervals were above a hypothetical benchmark of 10 per 10,000. I’d check margins, contact costs, and unsubscribes before expanding either campaign.
