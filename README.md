@@ -4,7 +4,11 @@
 
 I’m pursuing an M.A. in Statistics at Columbia University and seeking **2027 Data Analyst and Product Analyst roles**. I focus on purchase funnels, experimentation, and customer retention.
 
-**One-page business cases** · [Can we trust the purchase funnel?](https://github.com/yingluokongcheng/ga4-event-quality-sql/blob/main/docs/BUSINESS_CASE.md) · [Did the emails increase purchases?](https://github.com/yingluokongcheng/hillstrom-email-incrementality/blob/main/docs/BUSINESS_CASE.md)
+**One-page business cases**
+
+- **GA4** · [Can we trust the purchase funnel?](https://github.com/yingluokongcheng/ga4-event-quality-sql/blob/main/docs/BUSINESS_CASE.md)
+- **Hillstrom** · [Did the emails increase purchases?](https://github.com/yingluokongcheng/hillstrom-email-incrementality/blob/main/docs/BUSINESS_CASE.md)
+- **Olist** · [Should regional buying patterns guide retention?](https://github.com/yingluokongcheng/olist-repeat-purchase/blob/main/docs/BUSINESS_CASE.md)
 
 ## [GA4](https://github.com/yingluokongcheng/ga4-event-quality-sql) · Auditing an e-commerce funnel with SQL
 
